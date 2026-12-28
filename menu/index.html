@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>未来のギャルゲー</title>
+<meta name="description" content="2択×10回の会話ゲーム、全11話。彼女の話をうまくずらして、こっちを向かせる。">
+<meta property="og:title" content="未来のギャルゲー">
+<meta property="og:description" content="2択×10回の会話ゲーム、全11話。彼女の話をうまくずらして、こっちを向かせる。">
+<meta property="og:image" content="https://sotachan-7sai.github.io/shuuden-10min/menu/card.jpg">
+<meta property="og:url" content="https://sotachan-7sai.github.io/shuuden-10min/menu/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sotachan-7sai.github.io/shuuden-10min/menu/card.jpg">
+<style>
+@font-face{font-family:"Keijiban";src:url("menu.woff2") format("woff2");font-display:swap}
+:root{--bg:#07080c;--board:#0d0f15;--line:#232733;--amber:#ffbe46;--green:#5fe082;--red:#ff5d52;--text:#e8ebf5;--sub:#8b93ab}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Yu Gothic UI","Meiryo",sans-serif;min-height:100vh}
+main{max-width:980px;margin:0 auto;padding:7vh 16px 10vh}
+h1{font-family:"Keijiban",sans-serif;font-weight:400;font-size:30px;letter-spacing:.14em;color:var(--green);text-shadow:0 0 12px rgba(80,224,120,.5);margin:0 0 6px}
+.lead{color:var(--sub);font-size:15px;margin:0 0 26px;line-height:1.8}
+.board{background:var(--board);border:2px solid #1c2029;border-radius:10px;padding:8px 18px 14px;box-shadow:0 0 0 6px #030406}
+.head,.row{display:grid;grid-template-columns:96px 1fr 210px;gap:0 18px;align-items:center}
+.head{font-family:"Keijiban",sans-serif;color:var(--sub);font-size:15px;padding:10px 96px 8px 0;border-bottom:1px solid var(--line)}
+.row{position:relative;padding:16px 96px 14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;min-height:104px}
+.row:last-child{border-bottom:none}
+.t{font-family:"Keijiban",monospace;font-size:28px;color:var(--red);text-shadow:0 0 10px rgba(255,93,82,.45)}
+.n{font-family:"Keijiban",sans-serif;font-size:30px;line-height:1.3;color:var(--amber);text-shadow:0 0 14px rgba(255,176,46,.5);letter-spacing:.03em}
+.p{font-family:"Keijiban",sans-serif;font-size:17px;color:var(--green)}
+.m{grid-column:2 / 4;color:var(--sub);font-size:14px;margin-top:6px}
+.row img{position:absolute;right:0;top:12px;width:78px;height:84px;object-fit:cover;object-position:50% 18%;border-radius:6px;opacity:.9}
+.row:hover .n,.row:focus-visible .n{color:#ffe2a0}
+.row:hover img{opacity:1}
+.row:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+footer{color:var(--sub);font-size:13px;margin-top:22px;line-height:1.8}
+@media (max-width:700px){
+  .head{display:none}
+  .row{grid-template-columns:76px 1fr;padding-right:84px}
+  .t{font-size:22px}.n{font-size:22px}
+  .p{grid-column:2;font-size:14px;margin-top:2px}.m{grid-column:1 / 3}
+  .row img{width:70px;height:76px}
+}
+</style></head><body><main>
+<h1>未来のギャルゲー</h1>
+<p class="lead">2択×10回の会話ゲーム。彼女の話をうまくずらして、こっちを向かせる。押すと始められます（音が出ます）。</p>
+<div class="board">
+<div class="head"><span>発時刻</span><span>行先</span><span>のりば</span></div>
+<a class="row" href="https://sotachan-7sai.github.io/heiten-10min/"><span class="t">0:50</span><span class="n">閉店まで、あと10分</span><span class="p">店内 ／ キャバ嬢</span><img src="e/heiten-10min.jpg" alt=""><span class="m">お金で笑わせるな。営業の向こうの彼女に届いて、店の外で会う約束を取りつけろ。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/yakin-ake-10min/"><span class="t">5:50</span><span class="n">夜勤明けまで、あと10分</span><span class="p">レジ ／ 店員さん</span><img src="e/yakin-ake-10min.jpg" alt=""><span class="m">レジのやりとりをうまくずらして、朝ごはんに誘え。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/gaitou-enzetsu-10min/"><span class="t">12:50</span><span class="n">街頭演説終了まで、あと10分</span><span class="p">演説 ／ 候補者さん</span><img src="e/gaitou-enzetsu-10min.jpg" alt=""><span class="m">政策の話をうまくずらして、候補者の向こうにいる彼女に届け。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/tsugino-apo-30min/"><span class="t">14:30</span><span class="n">次のアポまで、あと30分</span><span class="p">喫茶店 ／ 会社を辞めた後輩</span><img src="e/tsugino-apo-30min.jpg" alt=""><span class="m">保険の勧誘をうまくかわして、デートに誘え。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/chakuriku-10min/"><span class="t">15:50</span><span class="n">着陸まで、あと10分</span><span class="p">となりの席 ／ エミリー</span><img src="e/chakuriku-10min.jpg" alt=""><span class="m">カタコトの日本語をうまく受けとめて、ガイドブックの向こうにいる彼女に届け。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/akushukai-10min/"><span class="t">16:50</span><span class="n">握手会終了まで、あと10分</span><span class="p">握手会 ／ 推し</span><img src="e/akushukai-10min.jpg" alt=""><span class="m">営業スマイルの向こうの彼女に届いて、デートの約束を取りつけろ。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/masui-30min/"><span class="t">18:30</span><span class="n">麻酔が切れるまで、あと30分</span><span class="p">診察室 ／ 患者さん</span><img src="e/masui-30min.jpg" alt=""><span class="m">先生と患者のまま終わらせるな。麻酔が切れたら、ごはんに誘え。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/kaisatsu-10min/"><span class="t">21:50</span><span class="n">改札交代まで、あと10分</span><span class="p">窓口 ／ 駅員さん</span><img src="e/kaisatsu-10min.jpg" alt=""><span class="m">精算の話をうまくずらして、制服の向こうにいる彼女に届け。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/shoutou-10min/"><span class="t">21:50</span><span class="n">消灯まで、あと10分</span><span class="p">夜の見回り ／ ナースさん</span><img src="e/shoutou-10min.jpg" alt=""><span class="m">検温と問診をうまくずらして、退院のあとのデートに誘え。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/last-order-10min/"><span class="t">22:50</span><span class="n">ラストオーダーまで、あと10分</span><span class="p">注文 ／ 店員さん</span><img src="e/last-order-10min.jpg" alt=""><span class="m">注文の話をうまくずらして、エプロンの向こうにいる彼女に届け。</span></a>
+<a class="row" href="https://sotachan-7sai.github.io/shuuden-10min/"><span class="t">23:50</span><span class="n">終電まで、あと10分</span><span class="p">ホーム ／ 古着屋のギャル</span><img src="e/shuuden-10min.jpg" alt=""><span class="m"></span></a>
+</div>
+<footer>全11話。この入口に戻る時は、ブラウザの「戻る」。</footer>
+</main></body></html>
